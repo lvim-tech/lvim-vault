@@ -59,6 +59,9 @@ manager is needed.
 
 ### Native (vim.pack)
 
+lvim-pack reads `lua/lvim-vault/pack.lua` and installs lvim-utils and lvim-ui by itself; sqlite.lua is not
+listed there, and other plugin managers read none of it, so list all three.
+
 ```lua
 vim.pack.add({
     { src = "https://github.com/kkharji/sqlite.lua" },

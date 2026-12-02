@@ -53,6 +53,10 @@ treesitter highlighted, editable) that follows the focused row.
 - sqlite.lua (kkharji/sqlite.lua) — MANDATORY: the macro bank and the mark
   annotations ARE the plugin's data; there is no fallback backend.
 
+lvim-pack reads `lua/lvim-vault/pack.lua` and installs lvim-utils and lvim-ui
+by itself; sqlite.lua is not listed there, and other plugin managers read none
+of it, so list all three.
+
 Install with lvim-installer (`:LvimInstaller plugins`) or natively: >lua
   vim.pack.add({
       { src = "https://github.com/kkharji/sqlite.lua" },

@@ -60,7 +60,7 @@ function M.check()
     end
 
     local ok_vstore, vstore = pcall(require, "lvim-vault.store")
-    if ok_vstore and vstore.available() then
+    if ok_store and ok_vstore and vstore.available() then
         if vstore.is_open() then
             health.ok("database open: " .. tostring(vstore.path()))
             health.info(("schema version %d"):format(vstore.schema_version()))
